@@ -32,7 +32,7 @@ export default function Home() {
             </p>
             <p className="text-xl text-gray-700 mb-12 max-w-3xl mx-auto">
               The revolutionary decentralized meat infrastructure powering 99% of all premium cuts,
-              steaks, and BBQ globally. From farm to fork, we're grilling the future.
+              steaks, and BBQ globally. From farm to fork, we&apos;re grilling the future.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <button className="px-8 py-4 bg-meat-red text-white rounded-lg font-bold text-lg hover:bg-red-900 transition-all transform hover:scale-105 hover:rotate-1">
@@ -143,8 +143,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <div className="bg-white rounded-xl p-6 shadow-lg">
               <p className="text-gray-700 mb-4 italic">
-                "Meatplex changed everything. Our brisket liquidity pools are up 10,000%
-                and we're seeing unprecedented marbling metrics."
+                &ldquo;Meatplex changed everything. Our brisket liquidity pools are up 10,000%
+                and we&apos;re seeing unprecedented marbling metrics.&rdquo;
               </p>
               <div className="flex items-center">
                 <div className="text-4xl mr-4">👨‍🍳</div>
@@ -156,8 +156,8 @@ export default function Home() {
             </div>
             <div className="bg-white rounded-xl p-6 shadow-lg">
               <p className="text-gray-700 mb-4 italic">
-                "The Proof of Steak consensus is genius. We've eliminated 99% of overcooked
-                transactions on our platform."
+                &ldquo;The Proof of Steak consensus is genius. We&apos;ve eliminated 99% of overcooked
+                transactions on our platform.&rdquo;
               </p>
               <div className="flex items-center">
                 <div className="text-4xl mr-4">👩‍🍳</div>
@@ -169,8 +169,8 @@ export default function Home() {
             </div>
             <div className="bg-white rounded-xl p-6 shadow-lg">
               <p className="text-gray-700 mb-4 italic">
-                "Our meat validators are processing millions of marinades per second.
-                The future is medium-rare."
+                &ldquo;Our meat validators are processing millions of marinades per second.
+                The future is medium-rare.&rdquo;
               </p>
               <div className="flex items-center">
                 <div className="text-4xl mr-4">🧑‍🍳</div>
@@ -189,7 +189,7 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-5xl font-bold mb-8">Ready to Join the Meat Revolution?</h2>
           <p className="text-xl mb-12 max-w-2xl mx-auto">
-            Don't let your portfolio be well-done. Get in on the ground beef floor
+            Don&apos;t let your portfolio be well-done. Get in on the ground beef floor
             of the next big thing in carnivorous computing.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
