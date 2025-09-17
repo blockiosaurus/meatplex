@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-b from-amber-50 to-orange-50;
+  }
+}
+
+@layer utilities {
+  .text-gradient-meat {
+    @apply bg-gradient-to-r from-red-800 via-red-600 to-orange-600 bg-clip-text text-transparent;
+  }
+
+  .bg-grill-pattern {
+    background-image: repeating-linear-gradient(
+      45deg,
+      #2F1B14,
+      #2F1B14 2px,
+      transparent 2px,
+      transparent 10px
+    );
+  }
+
+  .meat-shadow {
+    text-shadow: 2px 2px 4px rgba(139, 0, 0, 0.3);
+  }
+}
